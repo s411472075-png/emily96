@@ -1,0 +1,66 @@
+/* 🌸 淡紅＋淡綠背景 + 點點 */
+body {
+  background: linear-gradient(135deg, #ffd6d6, #d6ffd6);
+  background-image: radial-gradient(#ffffff80 2px, transparent 2px);
+  background-size: 20px 20px;
+}
+
+/* 🧁 所有內容浮在裝飾上面 */
+body * {
+  position: relative;
+  z-index: 2;
+}
+
+/* 🎀 裝飾層 */
+.decorations {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* 🐹 倉鼠 */
+.hamster {
+  position: absolute;
+  font-size: 70px;
+}
+
+/* 三隻位置 */
+.h1 { top: 10%; left: 5%; }
+.h2 { top: 60%; left: 10%; }
+.h3 { top: 30%; right: 5%; }
+
+/* 🎀 蝴蝶結 */
+.bow {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: #ff9eb5;
+  border-radius: 50% 50% 0 0;
+}
+
+.bow::before,
+.bow::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: #ff9eb5;
+  border-radius: 50% 50% 0 0;
+}
+
+.bow::before { left: -15px; }
+.bow::after { left: 15px; }
+
+/* 8個位置 */
+.b1 { top: 5%; left: 20%; }
+.b2 { top: 15%; right: 10%; }
+.b3 { top: 40%; left: 30%; }
+.b4 { top: 70%; right: 20%; }
+.b5 { top: 80%; left: 10%; }
+.b6 { top: 25%; left: 70%; }
+.b7 { top: 55%; right: 5%; }
+.b8 { top: 10%; left: 50%; }
